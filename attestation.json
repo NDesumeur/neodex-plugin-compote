@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.compote",
   "repo": "NDesumeur/neodex-plugin-compote",
-  "version": "1.3.0",
-  "sha256": "5397705e01d609ed07877a8c913ddb8cc01ee75f6d2097dd6816a83f91a2f82d",
-  "approvedAt": "2026-11-25T17:16:41.245Z",
+  "version": "1.3.1",
+  "sha256": "ffde70b5d31e66861759b5aa79232317b7f292801666caefda5514c22937ceec",
+  "approvedAt": "2026-12-03T13:21:54.145Z",
   "neobase": ">=4.0.0",
-  "signature": "bJcKPgSWAakZROsbVfA/UMKJzTONr6oDm525pgg+H1x/Pjhsi1dcn5TYx+c/XyjYfWeYEKxLpSd2HHJMLH58Dg=="
+  "signature": "DENju+UQtZEfEaxLzCLY9tIUW75lEEhGi7HpLIQbUMtX5K57+5uFJNvduB3+4UvM33ZoD47c5Sz3TNk4wbguBQ=="
 }
